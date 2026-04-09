@@ -1,0 +1,21 @@
+{
+  "name": "ordering-backend",
+  "version": "1.0.0",
+  "description": "Node.js backend for menu data persistence",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:migrate:json": "node scripts/migrate_json_to_postgres.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.0",
+    "express": "^4.19.2",
+    "pg": "^8.20.0"
+  }
+}

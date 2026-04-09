@@ -1,0 +1,1388 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-04-03T07:10:54.565Z"
+  },
+  "dishes": [
+    {
+      "id": 2,
+      "name": "鱼香肉丝",
+      "price": 26,
+      "category": "热菜",
+      "img": "",
+      "ingredients": "",
+      "method": ""
+    },
+    {
+      "id": 3,
+      "name": "西红柿炒蛋",
+      "price": 18,
+      "category": "家常",
+      "img": "",
+      "ingredients": "",
+      "method": ""
+    },
+    {
+      "id": 4,
+      "name": "????_1",
+      "price": 0,
+      "category": "未分类",
+      "img": "",
+      "ingredients": "??A\n??B",
+      "method": "??1\n??2"
+    },
+    {
+      "id": 5,
+      "name": "????_2",
+      "price": 0,
+      "category": "未分类",
+      "img": "",
+      "ingredients": "??A\n??B",
+      "method": "??1\n??2"
+    },
+    {
+      "id": 6,
+      "name": "????_3",
+      "price": 0,
+      "category": "未分类",
+      "img": "",
+      "ingredients": "??A\n??B",
+      "method": "??1\n??2"
+    },
+    {
+      "id": 7,
+      "name": "????_4",
+      "price": 0,
+      "category": "未分类",
+      "img": "",
+      "ingredients": "??A\n??B",
+      "method": "??1\n??2"
+    },
+    {
+      "id": 8,
+      "name": "????_5",
+      "price": 0,
+      "category": "未分类",
+      "img": "",
+      "ingredients": "??A\n??B",
+      "method": "??1\n??2"
+    },
+    {
+      "id": 9,
+      "name": "????_6",
+      "price": 0,
+      "category": "未分类",
+      "img": "",
+      "ingredients": "??A\n??B",
+      "method": "??1\n??2"
+    },
+    {
+      "id": 11,
+      "name": "????_8",
+      "price": 0,
+      "category": "未分类",
+      "img": "",
+      "ingredients": "??A\n??B",
+      "method": "??1\n??2"
+    }
+  ],
+  "orders": {
+    "nextOrderId": 139,
+    "current": {
+      "items": [],
+      "orders": []
+    },
+    "history": [
+      {
+        "orderId": 138,
+        "createdAt": "2026-04-03T07:10:53.916Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 88,
+          "username": "ua1775200249774"
+        },
+        "completedAt": "2026-04-03T07:10:53.922Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        },
+        "orderImage": "",
+        "updatedAt": "2026-04-03T07:10:54.565Z"
+      },
+      {
+        "orderId": 135,
+        "createdAt": "2026-04-03T07:10:50.842Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 88,
+          "username": "ua1775200249774"
+        },
+        "completedAt": "2026-04-03T07:10:51.510Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 134,
+        "createdAt": "2026-04-03T07:08:07.759Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 11,
+            "name": "????_8",
+            "category": "未分类"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 4,
+          "username": "admin"
+        },
+        "completedAt": "2026-04-03T07:08:21.190Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 14,
+        "createdAt": "2026-04-02T08:06:10.674Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 4,
+          "username": "admin"
+        },
+        "completedAt": "2026-04-03T07:08:15.442Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 15,
+        "createdAt": "2026-04-02T08:11:25.903Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 4,
+          "username": "admin"
+        },
+        "completedAt": "2026-04-03T07:08:14.805Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 52,
+        "createdAt": "2026-04-02T08:37:16.366Z",
+        "itemCount": 2,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          },
+          {
+            "id": 3,
+            "name": "?????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 31,
+          "username": "ub1775119036335"
+        },
+        "updatedAt": "2026-04-02T08:37:16.370Z",
+        "completedAt": "2026-04-03T07:08:14.178Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 66,
+        "createdAt": "2026-04-02T08:38:06.411Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 41,
+          "username": "ua1775119086394"
+        },
+        "completedAt": "2026-04-03T07:08:13.511Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 133,
+        "createdAt": "2026-04-02T08:46:13.620Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 87,
+          "username": "imgu1775119573607"
+        },
+        "completedAt": "2026-04-02T08:46:13.626Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 130,
+        "createdAt": "2026-04-02T08:44:21.785Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 85,
+          "username": "ua1775119460841"
+        },
+        "completedAt": "2026-04-02T08:44:22.369Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 127,
+        "createdAt": "2026-04-02T08:44:17.723Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 83,
+          "username": "ua1775119456772"
+        },
+        "completedAt": "2026-04-02T08:44:18.300Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 124,
+        "createdAt": "2026-04-02T08:44:13.739Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 81,
+          "username": "ua1775119452792"
+        },
+        "completedAt": "2026-04-02T08:44:14.309Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 121,
+        "createdAt": "2026-04-02T08:43:33.663Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 79,
+          "username": "ua1775119412707"
+        },
+        "completedAt": "2026-04-02T08:43:34.238Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 118,
+        "createdAt": "2026-04-02T08:43:29.562Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 77,
+          "username": "ua1775119408573"
+        },
+        "completedAt": "2026-04-02T08:43:30.142Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 115,
+        "createdAt": "2026-04-02T08:43:17.495Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 75,
+          "username": "ua1775119396530"
+        },
+        "completedAt": "2026-04-02T08:43:18.060Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 112,
+        "createdAt": "2026-04-02T08:43:13.434Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 73,
+          "username": "ua1775119392452"
+        },
+        "completedAt": "2026-04-02T08:43:14.026Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 109,
+        "createdAt": "2026-04-02T08:43:09.361Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 71,
+          "username": "ua1775119388383"
+        },
+        "completedAt": "2026-04-02T08:43:09.936Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 107,
+        "createdAt": "2026-04-02T08:41:56.166Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 69,
+          "username": "ua1775119316141"
+        },
+        "completedAt": "2026-04-02T08:41:56.176Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 104,
+        "createdAt": "2026-04-02T08:41:55.890Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 67,
+          "username": "ua1775119315868"
+        },
+        "completedAt": "2026-04-02T08:41:55.901Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 101,
+        "createdAt": "2026-04-02T08:41:55.610Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 65,
+          "username": "ua1775119315585"
+        },
+        "completedAt": "2026-04-02T08:41:55.621Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 98,
+        "createdAt": "2026-04-02T08:41:55.325Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 63,
+          "username": "ua1775119315301"
+        },
+        "completedAt": "2026-04-02T08:41:55.335Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 95,
+        "createdAt": "2026-04-02T08:41:54.942Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 61,
+          "username": "ua1775119314904"
+        },
+        "completedAt": "2026-04-02T08:41:54.963Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 92,
+        "createdAt": "2026-04-02T08:40:08.414Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 59,
+          "username": "ua1775119208397"
+        },
+        "completedAt": "2026-04-02T08:40:08.423Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 89,
+        "createdAt": "2026-04-02T08:40:08.151Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 57,
+          "username": "ua1775119208129"
+        },
+        "completedAt": "2026-04-02T08:40:08.161Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 86,
+        "createdAt": "2026-04-02T08:40:07.898Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 55,
+          "username": "ua1775119207882"
+        },
+        "completedAt": "2026-04-02T08:40:07.907Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 83,
+        "createdAt": "2026-04-02T08:40:07.607Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 53,
+          "username": "ua1775119207585"
+        },
+        "completedAt": "2026-04-02T08:40:07.616Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 80,
+        "createdAt": "2026-04-02T08:40:02.045Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 51,
+          "username": "ua1775119201929"
+        },
+        "completedAt": "2026-04-02T08:40:02.124Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 77,
+        "createdAt": "2026-04-02T08:39:07.863Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 49,
+          "username": "ua1775119147846"
+        },
+        "completedAt": "2026-04-02T08:39:07.872Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 74,
+        "createdAt": "2026-04-02T08:39:07.603Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 47,
+          "username": "ua1775119147584"
+        },
+        "completedAt": "2026-04-02T08:39:07.615Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 71,
+        "createdAt": "2026-04-02T08:39:07.357Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 45,
+          "username": "ua1775119147341"
+        },
+        "completedAt": "2026-04-02T08:39:07.367Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 68,
+        "createdAt": "2026-04-02T08:39:07.085Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 43,
+          "username": "ua1775119147067"
+        },
+        "completedAt": "2026-04-02T08:39:07.096Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 63,
+        "createdAt": "2026-04-02T08:38:06.159Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 39,
+          "username": "ua1775119086140"
+        },
+        "completedAt": "2026-04-02T08:38:06.170Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 60,
+        "createdAt": "2026-04-02T08:38:05.896Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 37,
+          "username": "ua1775119085877"
+        },
+        "completedAt": "2026-04-02T08:38:05.906Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 57,
+        "createdAt": "2026-04-02T08:38:05.643Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 35,
+          "username": "ua1775119085625"
+        },
+        "completedAt": "2026-04-02T08:38:05.652Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 54,
+        "createdAt": "2026-04-02T08:38:05.364Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 33,
+          "username": "ua1775119085344"
+        },
+        "completedAt": "2026-04-02T08:38:05.377Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 51,
+        "createdAt": "2026-04-02T08:37:16.350Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 30,
+          "username": "ua1775119036335"
+        },
+        "completedAt": "2026-04-02T08:37:16.358Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 48,
+        "createdAt": "2026-04-02T08:37:15.820Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 28,
+          "username": "ua1775119035804"
+        },
+        "completedAt": "2026-04-02T08:37:15.828Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 45,
+        "createdAt": "2026-04-02T08:37:15.291Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 26,
+          "username": "ua1775119035276"
+        },
+        "completedAt": "2026-04-02T08:37:15.298Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 42,
+        "createdAt": "2026-04-02T08:37:14.769Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 24,
+          "username": "ua1775119034751"
+        },
+        "completedAt": "2026-04-02T08:37:14.778Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 39,
+        "createdAt": "2026-04-02T08:37:14.245Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 22,
+          "username": "ua1775119034231"
+        },
+        "completedAt": "2026-04-02T08:37:14.252Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 38,
+        "createdAt": "2026-04-02T08:37:04.604Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 20,
+          "username": "exu1775119024587"
+        },
+        "completedAt": "2026-04-02T08:37:04.610Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 35,
+        "createdAt": "2026-04-02T08:35:58.762Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 18,
+          "username": "ua1775118958741"
+        },
+        "completedAt": "2026-04-02T08:35:58.771Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 32,
+        "createdAt": "2026-04-02T08:35:58.545Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 16,
+          "username": "ua1775118958512"
+        },
+        "completedAt": "2026-04-02T08:35:58.553Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 29,
+        "createdAt": "2026-04-02T08:35:58.311Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 14,
+          "username": "ua1775118958295"
+        },
+        "completedAt": "2026-04-02T08:35:58.319Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 26,
+        "createdAt": "2026-04-02T08:35:58.093Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 12,
+          "username": "ua1775118958079"
+        },
+        "completedAt": "2026-04-02T08:35:58.101Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 23,
+        "createdAt": "2026-04-02T08:35:57.870Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 10,
+          "username": "ua1775118957854"
+        },
+        "completedAt": "2026-04-02T08:35:57.877Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 20,
+        "createdAt": "2026-04-02T08:32:35.703Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 8,
+          "username": "ua1775118755657"
+        },
+        "completedAt": "2026-04-02T08:32:35.745Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 19,
+        "createdAt": "2026-04-02T08:32:09.053Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 7,
+          "username": "t1775118729041"
+        },
+        "completedAt": "2026-04-02T08:32:09.059Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 16,
+        "createdAt": "2026-04-02T08:28:54.431Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "????",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 5,
+          "username": "ua1775118534296"
+        },
+        "completedAt": "2026-04-02T08:28:54.515Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 13,
+        "createdAt": "2026-04-02T08:02:43.646Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 11,
+            "name": "????_8",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 4,
+          "username": "admin"
+        },
+        "completedAt": "2026-04-02T08:03:32.407Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 12,
+        "createdAt": "2026-04-02T08:00:16.290Z",
+        "itemCount": 2,
+        "items": [
+          {
+            "id": 9,
+            "name": "????_6",
+            "category": "??"
+          },
+          {
+            "id": 11,
+            "name": "????_8",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 4,
+          "username": "admin"
+        },
+        "completedAt": "2026-04-02T08:00:24.393Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 11,
+        "createdAt": "2026-04-02T07:56:34.232Z",
+        "itemCount": 2,
+        "items": [
+          {
+            "id": 11,
+            "name": "????_8",
+            "category": "??"
+          },
+          {
+            "id": 9,
+            "name": "????_6",
+            "category": "??"
+          }
+        ],
+        "status": "已完成",
+        "createdBy": {
+          "id": 4,
+          "username": "admin"
+        },
+        "completedAt": "2026-04-02T08:00:21.146Z",
+        "completedBy": {
+          "id": 4,
+          "username": "admin"
+        }
+      },
+      {
+        "orderId": 10,
+        "createdAt": "2026-04-02T07:50:37.388Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          }
+        ]
+      },
+      {
+        "orderId": 9,
+        "createdAt": "2026-04-02T07:50:06.644Z",
+        "itemCount": 4,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          },
+          {
+            "id": 3,
+            "name": "西红柿炒蛋",
+            "category": "家常"
+          },
+          {
+            "id": 4,
+            "name": "????_1",
+            "category": "??"
+          },
+          {
+            "id": 5,
+            "name": "????_2",
+            "category": "??"
+          }
+        ]
+      },
+      {
+        "orderId": 8,
+        "createdAt": "2026-04-02T07:47:58.800Z",
+        "itemCount": 3,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          },
+          {
+            "id": 3,
+            "name": "西红柿炒蛋",
+            "category": "家常"
+          },
+          {
+            "id": 4,
+            "name": "????_1",
+            "category": "??"
+          }
+        ]
+      },
+      {
+        "orderId": 7,
+        "createdAt": "2026-04-02T07:32:58.243Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          }
+        ]
+      },
+      {
+        "orderId": 6,
+        "createdAt": "2026-04-02T07:30:51.934Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          }
+        ]
+      },
+      {
+        "orderId": 5,
+        "createdAt": "2026-04-02T07:23:27.462Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          }
+        ]
+      },
+      {
+        "orderId": 4,
+        "createdAt": "2026-04-02T07:18:06.298Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 1,
+            "name": "A",
+            "category": "C"
+          }
+        ]
+      },
+      {
+        "orderId": 3,
+        "createdAt": "2026-04-02T07:13:52.706Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 2,
+            "name": "鱼香肉丝",
+            "category": "热菜"
+          }
+        ]
+      },
+      {
+        "orderId": 2,
+        "createdAt": "2026-04-02T07:11:25.369Z",
+        "itemCount": 1,
+        "items": [
+          {
+            "id": 1,
+            "name": "testA",
+            "category": "test"
+          }
+        ]
+      },
+      {
+        "orderId": 1,
+        "createdAt": "2026-04-02T07:11:19.068Z",
+        "itemCount": 2,
+        "items": [
+          {
+            "id": 1,
+            "name": "testA",
+            "category": "test"
+          },
+          {
+            "id": 2,
+            "name": "testB",
+            "category": "test"
+          }
+        ]
+      }
+    ]
+  }
+}
