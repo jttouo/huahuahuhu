@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>我的订单</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<div class="page-auth-wrap">
+			<div class="auth-bar">
+				<span id="authStatus" class="muted-text">未登录</span>
+				<button type="button" id="goLoginBtn" class="secondary-btn">登录</button>
+				<button type="button" id="goRegisterBtn" class="secondary-btn">注册</button>
+				<button type="button" id="logoutBtn" class="secondary-btn" hidden>退出登录</button>
+			</div>
+		</div>
+
+		<section class="order-page-card">
+			<h2>我的订单</h2>
+			<h3>制作中</h3>
+			<ul id="myCurrentList" class="snapshot-list"></ul>
+			<h3>已完成</h3>
+			<ul id="myHistoryList" class="snapshot-list"></ul>
+			<div class="modal-actions" style="margin-top:12px;">
+				<button type="button" id="refreshBtn" class="secondary-btn">刷新</button>
+				<button type="button" id="backMenuBtn" class="secondary-btn">返回菜单</button>
+			</div>
+		</section>
+	</div>
+	<script src="app-config.js"></script>
+	<script src="data.js"></script>
+	<script src="my-orders.js"></script>
+</body>
+</html>

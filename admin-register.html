@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>注册管理员</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container order-page-card">
+		<h2>创建管理员账号</h2>
+		<form id="adminRegisterForm" class="add-form">
+			<input id="adminUsername" type="text" placeholder="管理员用户名" required>
+			<input id="adminPassword" type="password" placeholder="管理员密码" required>
+			<button type="submit">创建</button>
+		</form>
+		<p id="adminRegisterMessage" class="muted-text"></p>
+		<div class="modal-actions">
+			<button type="button" id="backMenuBtn" class="secondary-btn">返回菜单</button>
+		</div>
+	</div>
+	<script src="app-config.js"></script>
+	<script src="data.js"></script>
+	<script src="admin-register.js"></script>
+</body>
+</html>

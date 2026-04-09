@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>确认下单</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<div class="page-auth-wrap">
+			<div class="auth-bar">
+				<span id="authStatus" class="muted-text">未登录</span>
+				<button type="button" id="goLoginBtn" class="secondary-btn">登录</button>
+				<button type="button" id="goRegisterBtn" class="secondary-btn">注册</button>
+				<button type="button" id="logoutBtn" class="secondary-btn" hidden>退出登录</button>
+			</div>
+		</div>
+
+		<section class="order-page-card">
+			<h2>确认下单</h2>
+			<ul id="checkoutList" class="order-list"></ul>
+			<p id="checkoutMessage" class="muted-text"></p>
+			<div class="modal-actions">
+				<button type="button" id="submitOrderBtn">确认下单</button>
+				<button type="button" id="goHistoryBtn" class="secondary-btn">查看历史</button>
+				<button type="button" id="backMenuBtn" class="secondary-btn">返回菜单</button>
+			</div>
+		</section>
+	</div>
+	<script src="app-config.js"></script>
+	<script src="data.js"></script>
+	<script src="order.js"></script>
+</body>
+</html>

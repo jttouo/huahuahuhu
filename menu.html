@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>花花糊糊家的饭</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container">
+		<section id="moduleHero" data-module-id="moduleHero" class="hero">
+			<h1>花花糊糊家的饭</h1>
+			<p>今天吃点啥</p>
+			<div class="auth-bar">
+				<span id="authStatus" class="muted-text">未登录</span>
+				<button type="button" id="goChangeUsernameBtn" class="secondary-btn" hidden>改用户名</button>
+				<button type="button" id="goChangePasswordBtn" class="secondary-btn" hidden>改密码</button>
+				<button type="button" id="goAdminRegisterBtn" class="secondary-btn" hidden>注册管理员</button>
+				<button type="button" id="goLoginBtn" class="secondary-btn">登录</button>
+				<button type="button" id="goRegisterBtn" class="secondary-btn">注册</button>
+				<button type="button" id="logoutBtn" class="secondary-btn" hidden>退出</button>
+			</div>
+		</section>
+
+		<section id="moduleMenu" data-module-id="moduleMenu">
+			<div class="section-head">
+				<h2>菜单列表</h2>
+			</div>
+			<div class="toolbar">
+				<select id="categoryFilter"></select>
+				<input id="searchInput" type="text" placeholder="搜索菜名/分类">
+				<label class="toggle-inline">
+					<input id="favoriteOnlyToggle" type="checkbox">
+					仅看收藏
+				</label>
+				<span id="syncStatus" class="sync-status sync-syncing">连接中</span>
+			</div>
+			<ul id="menuList" class="menu-list"></ul>
+			<div class="toolbar">
+				<select id="categoryManageSelect"></select>
+				<input id="newCategoryNameInput" type="text" placeholder="新分类名">
+				<button type="button" id="renameCategoryBtn" class="secondary-btn">重命名分类</button>
+				<button type="button" id="deleteCategoryBtn" class="delete-btn">删除分类</button>
+			</div>
+		</section>
+
+		<section id="moduleFavorite" data-module-id="moduleFavorite">
+			<h2>我的收藏</h2>
+			<ul id="favoriteList" class="menu-list"></ul>
+		</section>
+
+		<section id="moduleAdd" data-module-id="moduleAdd">
+			<h2>新增菜品</h2>
+			<form id="addForm" class="add-form">
+				<input id="dishName" type="text" placeholder="菜名" required>
+				<input id="dishCategory" type="text" placeholder="分类">
+				<textarea id="dishIngredients" placeholder="原料（每行一条）"></textarea>
+				<textarea id="dishMethod" placeholder="做法（每行一条）"></textarea>
+				<input id="dishImg" type="file" accept="image/*">
+				<button type="submit">保存菜品</button>
+			</form>
+			<div id="imgPreview" class="preview-wrap"></div>
+		</section>
+
+		<section id="moduleOrder" data-module-id="moduleOrder">
+			<h2>已点菜品</h2>
+			<ul id="orderList" class="order-list"></ul>
+			<div class="toolbar">
+				<span id="orderCount" class="muted-text">共 0 项</span>
+				<button type="button" id="clearOrderBtn" class="secondary-btn">清空</button>
+				<button type="button" id="checkoutBtn">去下单</button>
+				<button type="button" id="goMyOrdersBtn" class="secondary-btn">我的订单</button>
+				<button type="button" id="goHistoryBtn" class="secondary-btn">订单历史</button>
+			</div>
+		</section>
+
+		<section id="moduleDIY" data-module-id="moduleDIY" class="diy-panel">
+			<div class="section-head">
+				<h2>页面DIY</h2>
+			</div>
+			<p class="muted-text">支持拖拽排序、显示隐藏模块，保存后下次自动恢复。</p>
+			<ul id="diyModulesList" class="snapshot-list"></ul>
+			<div class="admin-actions">
+				<button type="button" id="saveLayoutBtn" class="secondary-btn">保存布局</button>
+				<button type="button" id="resetLayoutBtn" class="secondary-btn">恢复默认</button>
+			</div>
+		</section>
+
+		<details id="moduleAdmin" data-module-id="moduleAdmin" class="admin-panel">
+			<summary>管理员工具</summary>
+			<div class="admin-grid">
+				<input id="adminToken" type="text" placeholder="备份令牌">
+				<div class="admin-actions">
+					<button type="button" id="saveTokenBtn" class="secondary-btn">保存令牌</button>
+					<button type="button" id="exportBackupBtn" class="secondary-btn">导出备份</button>
+				</div>
+				<input id="importFile" type="file" accept="application/json">
+				<select id="importMode">
+					<option value="replace">replace</option>
+					<option value="merge">merge</option>
+				</select>
+				<div class="admin-actions">
+					<button type="button" id="dryRunImportBtn" class="secondary-btn">导入预检</button>
+					<button type="button" id="importNowBtn" class="secondary-btn">执行导入</button>
+					<button type="button" id="loadSnapshotsBtn" class="secondary-btn">加载快照</button>
+				</div>
+				<ul id="snapshotsList" class="snapshot-list"></ul>
+				<div id="importReport" class="admin-report"></div>
+			</div>
+		</details>
+	</div>
+
+	<div id="toastHost"></div>
+
+	<div id="editModal" class="modal" hidden>
+		<div class="modal-content">
+			<h3>编辑菜品</h3>
+			<form id="editForm" class="edit-form">
+				<input id="editDishName" type="text" placeholder="菜名" required>
+				<input id="editDishCategory" type="text" placeholder="分类">
+				<textarea id="editDishIngredients" placeholder="原料"></textarea>
+				<textarea id="editDishMethod" placeholder="做法"></textarea>
+				<input id="editDishImg" type="file" accept="image/*">
+				<div id="editImgPreview" class="preview-wrap"></div>
+				<div class="modal-actions">
+					<button type="button" id="clearEditImgBtn" class="secondary-btn">清除图片</button>
+					<button type="button" id="cancelEditBtn" class="secondary-btn">取消</button>
+					<button type="submit">保存</button>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<div id="deleteModal" class="modal" hidden>
+		<div class="modal-content">
+			<h3>删除确认</h3>
+			<p>确定删除菜品：<strong id="deleteDishName"></strong>？</p>
+			<div class="modal-actions">
+				<button type="button" id="cancelDeleteBtn" class="secondary-btn">取消</button>
+				<button type="button" id="confirmDeleteBtn" class="delete-btn">确认删除</button>
+			</div>
+		</div>
+	</div>
+
+	<div id="orderNoticeModal" class="modal" hidden>
+		<div class="modal-content">
+			<h3>新订单提醒</h3>
+			<p id="orderNoticeText"></p>
+			<div class="modal-actions">
+				<button type="button" id="orderNoticeViewHistoryBtn" class="secondary-btn">查看订单</button>
+				<button type="button" id="orderNoticeCloseBtn" class="secondary-btn">关闭</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="app-config.js"></script>
+	<script src="data.js"></script>
+	<script src="menu.js"></script>
+</body>
+</html>

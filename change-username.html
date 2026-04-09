@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>修改用户名</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="container order-page-card">
+		<h2>修改用户名</h2>
+		<form id="changeUsernameForm" class="add-form">
+			<input id="newUsername" type="text" placeholder="新用户名" required>
+			<button type="submit">确认修改</button>
+		</form>
+		<p id="changeUsernameMessage" class="muted-text"></p>
+		<div class="modal-actions">
+			<button type="button" id="backMenuBtn" class="secondary-btn">返回菜单</button>
+		</div>
+	</div>
+	<script src="app-config.js"></script>
+	<script src="data.js"></script>
+	<script src="change-username.js"></script>
+</body>
+</html>
